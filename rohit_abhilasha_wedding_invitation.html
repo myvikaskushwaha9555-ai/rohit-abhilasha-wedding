@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#650d1b">
+  <title>Rohit & Abhilasha | Wedding Invitation</title>
+  <style>
+    :root {
+      --wine: #650d1b;
+      --deep: #35070f;
+      --gold: #e6c477;
+      --pale: #fff4dc;
+      --cream: #fffaf0;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--cream);
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(ellipse at top, rgba(230,196,119,.13), transparent 55%),
+        linear-gradient(145deg, #2a050c, var(--wine) 55%, #30060e);
+      text-align: center;
+    }
+    .page {
+      min-height: 100vh;
+      padding: 22px 14px 42px;
+      position: relative;
+      overflow: hidden;
+    }
+    .page::before, .page::after {
+      content: "✦  ❀  ✦";
+      position: absolute;
+      color: rgba(230,196,119,.23);
+      font-size: clamp(26px, 6vw, 52px);
+      letter-spacing: 14px;
+      pointer-events: none;
+    }
+    .page::before { top: 22px; left: -8px; transform: rotate(-18deg); }
+    .page::after { bottom: 18px; right: -8px; transform: rotate(162deg); }
+    .invite {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: clamp(24px, 6vw, 58px) clamp(18px, 6vw, 56px);
+      border: 1px solid var(--gold);
+      outline: 1px solid rgba(230,196,119,.45);
+      outline-offset: 7px;
+      background: linear-gradient(180deg, rgba(255,250,240,.07), rgba(20,0,5,.2));
+      box-shadow: 0 18px 70px rgba(0,0,0,.35);
+      position: relative;
+    }
+    .ornament { color: var(--gold); font-size: 27px; letter-spacing: 8px; }
+    .eyebrow {
+      color: var(--gold); text-transform: uppercase; letter-spacing: .28em;
+      font: 11px/1.8 Arial, sans-serif; margin: 17px 0 8px;
+    }
+    h1 {
+      color: var(--gold); font-weight: 400; line-height: 1.08;
+      font-size: clamp(43px, 10vw, 78px); margin: 12px 0;
+      text-shadow: 0 3px 18px rgba(0,0,0,.28);
+    }
+    .amp { display: block; font-style: italic; font-size: .58em; margin: 3px 0; }
+    .subtitle { color: var(--pale); font-size: clamp(16px, 3vw, 21px); line-height: 1.7; }
+    .rule { width: 110px; height: 1px; background: var(--gold); margin: 25px auto; }
+    .message {
+      max-width: 570px; margin: 0 auto; color: #fff1d5;
+      font-size: 17px; line-height: 1.85;
+    }
+    .names-label { color: var(--gold); letter-spacing: .18em; text-transform: uppercase; font: 11px Arial, sans-serif; }
+    .details {
+      display: grid; grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 14px; max-width: 560px; margin: 28px auto;
+    }
+    .detail {
+      border: 1px solid rgba(230,196,119,.55); padding: 17px 10px;
+      background: rgba(0,0,0,.12);
+    }
+    .detail strong { display: block; color: var(--gold); font-size: 19px; font-weight: 400; margin-bottom: 7px; }
+    .detail span { color: var(--pale); font: 12px/1.6 Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+    .countdown-title { color: var(--gold); font: 11px Arial, sans-serif; letter-spacing: .2em; text-transform: uppercase; }
+    .countdown { display: flex; justify-content: center; gap: 10px; margin: 15px auto 28px; flex-wrap: wrap; }
+    .time-box { min-width: 72px; padding: 11px 8px; border: 1px solid rgba(230,196,119,.45); }
+    .time-box b { display: block; color: var(--gold); font-size: 25px; font-weight: 400; }
+    .time-box small { color: #f6e5c5; font: 10px Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+    .actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    a.button, button.button {
+      appearance: none; border: 1px solid var(--gold); background: var(--gold);
+      color: var(--deep); text-decoration: none; cursor: pointer;
+      padding: 13px 20px; font: 12px Arial, sans-serif; letter-spacing: .1em;
+      text-transform: uppercase; transition: .2s ease;
+    }
+    a.button:hover, button.button:hover { background: transparent; color: var(--gold); }
+    .footer { color: #f0dba9; font-size: 15px; font-style: italic; margin-top: 31px; }
+    @media (max-width: 420px) {
+      .details { gap: 8px; }
+      .detail strong { font-size: 16px; }
+      .detail span { font-size: 10px; }
+      .time-box { min-width: 62px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="invite">
+      <div class="ornament">❧ ✦ ❧</div>
+      <p class="eyebrow">Together with our families</p>
+      <p class="subtitle">Request the pleasure of your company<br>as we celebrate the wedding of</p>
+
+      <h1>Rohit <span class="amp">&amp;</span> Abhilasha</h1>
+      <div class="rule"></div>
+
+      <p class="message">
+        Two hearts, two families, and one beautiful beginning.
+        We warmly invite you to join us on our special day.
+        Your presence and blessings will make this celebration
+        even more memorable.
+      </p>
+
+      <div class="rule"></div>
+      <div class="names-label">Wedding Celebration</div>
+      <div class="details">
+        <div class="detail">
+          <strong>Wednesday</strong>
+          <span>20 January 2027</span>
+        </div>
+        <div class="detail">
+          <strong>7:00 PM</strong>
+          <span>Wedding Ceremony</span>
+        </div>
+        <div class="detail" style="grid-column: 1 / -1;">
+          <strong>Village Sinoniya</strong>
+          <span>Barwasagar</span>
+        </div>
+      </div>
+
+      <p class="countdown-title">The celebration begins in</p>
+      <div class="countdown" aria-live="polite">
+        <div class="time-box"><b id="days">--</b><small>Days</small></div>
+        <div class="time-box"><b id="hours">--</b><small>Hours</small></div>
+        <div class="time-box"><b id="minutes">--</b><small>Minutes</small></div>
+        <div class="time-box"><b id="seconds">--</b><small>Seconds</small></div>
+      </div>
+
+      <div class="actions">
+        <a class="button" href="https://maps.app.goo.gl/mopJ9gw3MV2ZPNyx9" target="_blank" rel="noopener">Get Directions</a>
+        <button class="button" id="musicButton" type="button">♫ Play Music</button>
+      </div>
+      <p class="footer">With love, joy &amp; blessings — we look forward to celebrating with you.</p>
+      <div class="ornament" style="margin-top:22px;">❧ ✦ ❧</div>
+    </section>
+  </main>
+
+  <script>
+    // Wedding date and time: 20 January 2027, 7:00 PM (India Standard Time)
+    const weddingDate = new Date("2027-01-20T19:00:00+05:30").getTime();
+    function updateCountdown() {
+      const distance = weddingDate - Date.now();
+      if (distance <= 0) {
+        document.querySelector(".countdown").innerHTML = "<p class='subtitle'>The celebration day is here!</p>";
+        return;
+      }
+      const values = {
+        days: Math.floor(distance / 86400000),
+        hours: Math.floor((distance % 86400000) / 3600000),
+        minutes: Math.floor((distance % 3600000) / 60000),
+        seconds: Math.floor((distance % 60000) / 1000)
+      };
+      Object.entries(values).forEach(([id, value]) => {
+        document.getElementById(id).textContent = String(value).padStart(2, "0");
+      });
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Gentle original ambient tones. Browsers require a visitor tap before audio can play.
+    let audioContext = null, oscillators = [], musicTimer = null, playing = false, noteIndex = 0;
+    const notes = [261.63, 329.63, 392.00, 329.63, 293.66, 349.23, 440.00, 349.23];
+    const musicButton = document.getElementById("musicButton");
+
+    function playNote() {
+      if (!playing || !audioContext) return;
+      const osc = audioContext.createOscillator();
+      const gain = audioContext.createGain();
+      osc.type = "sine";
+      osc.frequency.value = notes[noteIndex % notes.length];
+      gain.gain.setValueAtTime(0.0001, audioContext.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.035, audioContext.currentTime + 0.12);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioContext.currentTime + 1.25);
+      osc.connect(gain); gain.connect(audioContext.destination);
+      osc.start(); osc.stop(audioContext.currentTime + 1.3);
+      noteIndex++;
+    }
+    musicButton.addEventListener("click", async () => {
+      if (!playing) {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) { musicButton.textContent = "Music unavailable"; return; }
+        audioContext = audioContext || new AudioCtx();
+        if (audioContext.state === "suspended") await audioContext.resume();
+        playing = true;
+        playNote();
+        musicTimer = setInterval(playNote, 700);
+        musicButton.textContent = "Ⅱ Pause Music";
+      } else {
+        playing = false;
+        clearInterval(musicTimer);
+        if (audioContext && audioContext.state === "running") await audioContext.suspend();
+        musicButton.textContent = "♫ Play Music";
+      }
+    });
+  </script>
+</body>
+</html>
